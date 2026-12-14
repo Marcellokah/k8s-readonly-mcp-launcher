@@ -26,7 +26,7 @@ This is *not* an MCP server of its own. The MCP server is the open-source `kuber
 ## Setup
 
 ```bash
-git clone https://github.com/<you>/k8s-readonly-mcp-launcher.git
+git clone https://github.com/Marcellokah/k8s-readonly-mcp-launcher.git
 cd k8s-readonly-mcp-launcher
 
 # 1. Describe your clusters (this file is git-ignored)
