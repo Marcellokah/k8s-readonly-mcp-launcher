@@ -1,0 +1,29 @@
+{
+  "name": "k8s-readonly-mcp-launcher",
+  "version": "1.0.0",
+  "description": "Hardened read-only launcher for kubernetes-mcp-server: token outside the kubeconfig (exec credential plugin), kubeconfig generated from JSON with sameAs inheritance, fail-fast token check.",
+  "license": "MIT",
+  "author": "Marcell Almási",
+  "keywords": [
+    "mcp",
+    "kubernetes",
+    "kubernetes-mcp-server",
+    "read-only",
+    "kubeconfig",
+    "exec-credential"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "lint": "eslint . && npm run lint:sh",
+    "lint:sh": "shellcheck *.sh"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  }
+}

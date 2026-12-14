@@ -1,0 +1,12 @@
+# Private cluster data, generated kubeconfigs and tokens - never commit
+*.local.json
+.state/
+.kubeconfig.*
+*.pem
+*.crt
+*.key
+certs/
+.env
+.env.*
+node_modules/
+.DS_Store

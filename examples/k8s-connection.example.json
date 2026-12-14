@@ -1,0 +1,22 @@
+{
+  "_comment": "Copy to k8s-connection.local.json (git-ignored) or point K8S_CONN_FILE at your copy. NO TOKEN HERE - store it with ./set-token.sh <account>.",
+  "_server": "The Kubernetes API server URL - NOT the dashboard's web URL. Take it from an existing kubeconfig: clusters[].cluster.server, e.g. https://<host>:6443 or a managed-cluster endpoint.",
+  "_sameAs": "Inherits the referenced env's cluster settings (server, TLS, tokenAccount) but NEVER its namespace: two envs on one cluster live in different namespaces.",
+  "_namespace": "Default namespace when a tool call names none.",
+  "_tls": "Verified TLS by default. For a private CA use certificateAuthority (file path, relative to the launcher dir) OR caData (base64, the kubeconfig's certificate-authority-data). Last resort: insecureSkipTlsVerify: true.",
+  "_tokenAccount": "Optional. Which stored token to use; defaults to the sameAs target or the env name itself.",
+
+  "dev": {
+    "server": "https://k8s-api.dev.example.com:6443",
+    "namespace": "my-app-dev"
+  },
+  "test": {
+    "sameAs": "dev",
+    "namespace": "my-app-test"
+  },
+  "uat": {
+    "server": "https://k8s-api.uat.example.com:6443",
+    "namespace": "my-app-uat",
+    "certificateAuthority": "certs/uat-ca.pem"
+  }
+}

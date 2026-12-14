@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "k8s-dev": {
+      "command": "/absolute/path/to/k8s-readonly-mcp-launcher/run.sh",
+      "args": ["dev"]
+    },
+    "k8s-uat": {
+      "command": "/absolute/path/to/k8s-readonly-mcp-launcher/run.sh",
+      "args": ["uat"],
+      "env": {
+        "K8S_CONN_FILE": "/absolute/path/to/my-connections.json",
+        "K8S_MCP_ENV_FILE": "/absolute/path/to/private/.env"
+      }
+    }
+  }
+}
